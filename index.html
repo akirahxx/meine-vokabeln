@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Mein Vokabeltrainer</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    background: #f2f2f7;
+    min-height: 100vh;
+    padding: 2rem 1rem 3rem;
+  }
+  .header { text-align: center; margin-bottom: 2rem; }
+  .header h1 { font-size: 28px; font-weight: 700; color: #1c1c1e; margin-bottom: 6px; }
+  .header p { font-size: 14px; color: #8e8e93; }
+
+  .sets { display: flex; flex-direction: column; gap: 14px; max-width: 500px; margin: 0 auto; }
+
+  .set-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 1.2rem 1.4rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .set-card:active { transform: scale(0.98); box-shadow: 0 1px 6px rgba(0,0,0,.08); }
+
+  .set-icon {
+    font-size: 34px;
+    width: 58px; height: 58px;
+    background: #f2f2f7;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .set-info { flex: 1; }
+  .set-title { font-size: 17px; font-weight: 700; color: #1c1c1e; margin-bottom: 3px; }
+  .set-sub { font-size: 13px; color: #8e8e93; margin-bottom: 6px; }
+  .set-count {
+    display: inline-block;
+    font-size: 11px; font-weight: 600;
+    padding: 3px 10px; border-radius: 20px;
+    background: #e1f0ff; color: #0a52a0;
+  }
+  .set-arrow { font-size: 20px; color: #c7c7cc; }
+
+  .footer { text-align: center; margin-top: 2.5rem; font-size: 12px; color: #c7c7cc; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>📚 Mein Vokabeltrainer</h1>
+  <p>Wähle ein Vokabelset zum Üben</p>
+</div>
+
+<div class="sets">
+
+  <a class="set-card" href="social-media.html">
+    <div class="set-icon">📱</div>
+    <div class="set-info">
+      <div class="set-title">Social Media & Trends</div>
+      <div class="set-sub">Station 2 · Unit 4 · p. 80</div>
+      <span class="set-count">49 Vokabeln</span>
+    </div>
+    <div class="set-arrow">›</div>
+  </a>
+
+  <a class="set-card" href="gold-rush.html">
+    <div class="set-icon">⛏️</div>
+    <div class="set-info">
+      <div class="set-title">Gold Rush & Unit 4</div>
+      <div class="set-sub">Reading Corner · p. 84–86</div>
+      <span class="set-count">59 Vokabeln</span>
+    </div>
+    <div class="set-arrow">›</div>
+  </a>
+
+  <!-- Hier kommen später neue Sets rein -->
+
+</div>
+
+<div class="footer">Neue Vokabeln? Einfach ein neues Set hinzufügen 🚀</div>
+
+</body>
+</html>
